@@ -2,5 +2,6 @@
 <!-- Android 8–11 equivalent of data_extraction_rules.xml. -->
 <full-backup-content>
     <include domain="database" path="arrivelog.db" />
+    <include domain="database" path="arrivelog.db-wal" />
     <include domain="file" path="datastore/settings.json" />
 </full-backup-content>
